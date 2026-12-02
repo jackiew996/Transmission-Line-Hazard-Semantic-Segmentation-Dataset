@@ -1,6 +1,6 @@
 # Transmission Line Hazard Semantic Segmentation Dataset
 
-This dataset contains **1,038 annotated RGB remote sensing images** for semantic segmentation of hazards in transmission line corridors. The source imagery comes from the Gaofen-2 optical satellite. Each released image is **512 × 512 pixels** and has a corresponding segmentation mask and LabelMe annotation.
+This dataset contains **1,038 annotated RGB remote sensing images** for semantic segmentation of hazards in transmission line corridors. Each released image is **512 × 512 pixels** and has a corresponding segmentation mask and LabelMe annotation.
 
 ## Categories
 
