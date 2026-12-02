@@ -26,4 +26,4 @@ Files with the same numeric stem form one image–mask–annotation triplet. The
 
 ## Download
 
-Download `transmission-line-hazard-semantic-segmentation-1038.zip` from the repository's [Releases page](../../releases) and extract it. The release also provides `SHA256SUMS.txt` for checking the download.
+Download `Transmission-Line-Hazard-Semantic-Segmentation-Dataset-1038.zip` from the repository's [Releases page](../../releases) and extract it. The release also provides `SHA256SUMS.txt` for checking the download.
