@@ -1,0 +1,78 @@
+{
+  "dataset": "Transmission Line Hazard Semantic Segmentation Dataset",
+  "image_count": 1038,
+  "image_size": [
+    512,
+    512
+  ],
+  "foreground_categories": 5,
+  "mask_encoding": "RGB uint8 PNG",
+  "classes": [
+    {
+      "class_id": 0,
+      "label": "background",
+      "name_en": "Background",
+      "name_zh": "背景",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class_id": 1,
+      "label": "color_steel_tile",
+      "name_en": "Color-coated steel sheets",
+      "name_zh": "彩钢瓦类",
+      "rgb": [
+        128,
+        0,
+        0
+      ]
+    },
+    {
+      "class_id": 2,
+      "label": "tree_bamboo",
+      "name_en": "Trees and bamboo",
+      "name_zh": "树木竹林类",
+      "rgb": [
+        0,
+        128,
+        0
+      ]
+    },
+    {
+      "class_id": 3,
+      "label": "water",
+      "name_en": "Water bodies",
+      "name_zh": "水体类",
+      "rgb": [
+        128,
+        128,
+        0
+      ]
+    },
+    {
+      "class_id": 4,
+      "label": "floating_debris",
+      "name_en": "Windborne materials",
+      "name_zh": "易漂浮物类",
+      "rgb": [
+        0,
+        0,
+        128
+      ]
+    },
+    {
+      "class_id": 5,
+      "label": "building",
+      "name_en": "Buildings and structures",
+      "name_zh": "建（构）筑物类",
+      "rgb": [
+        255,
+        0,
+        255
+      ]
+    }
+  ]
+}
